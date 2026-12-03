@@ -171,7 +171,7 @@ export default function DominoCaribe() {
 
           <Results
             items={[
-              { value: "607", label: "automated tests, across 61 test files" },
+              { value: "612", label: "automated tests, across 61 test files" },
               { value: "5", label: "rule presets, plus Mi mesa for house rules" },
               { value: "3", label: "bot levels, all limited to one player’s view" },
               { value: "186", label: "commits, 177 of them co-written with Claude" },
@@ -179,7 +179,7 @@ export default function DominoCaribe() {
           />
 
           <P>
-            The spec says every rule needs a test, and that’s why there are 607 of them.
+            The spec says every rule needs a test, and that’s why there are 612 of them.
             GitHub runs them on every change, and a change doesn’t go into the live game
             until they pass.
           </P>
