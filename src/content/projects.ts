@@ -74,7 +74,7 @@ export const caseStudies: CaseStudy[] = [
     facts: [
       "Work in progress",
       "Sole designer and developer",
-      "607 automated tests",
+      "612 automated tests",
       "Dominican, Puerto Rican, and Cuban rules",
       "Online with friends",
     ],
