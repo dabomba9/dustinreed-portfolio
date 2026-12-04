@@ -410,9 +410,10 @@ export default function CurbNTurf() {
             find out what it cost. I’ve had to keep using mine.
           </P>
           <P>
-            It is not finished. The v2 redesign is underway now, reframing the whole
-            product around the freedom of the trip rather than the mechanics of booking
-            a spot, and I am writing backend alongside the design work to ship it.
+            It is not finished. I designed the whole v2 redesign, now live in beta at
+            new.curbnturf.com, reframing the product around the freedom of the trip
+            rather than the mechanics of booking a spot, and I am writing backend
+            alongside the design work to finish it.
           </P>
         </Column>
       </Wrap>
