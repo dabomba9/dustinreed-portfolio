@@ -29,7 +29,7 @@ export default function CurbNTurf() {
           { label: "Role", value: "Founding designer" },
           { label: "Scope", value: "Brand, product, web, native" },
           { label: "Started", value: "December 2018" },
-          { label: "Status", value: "Live; v2 in beta at new.curbnturf.com" },
+          { label: "Status", value: "Live; v2 at curbnturf.com" },
         ]}
       />
 
@@ -410,8 +410,8 @@ export default function CurbNTurf() {
             find out what it cost. I’ve had to keep using mine.
           </P>
           <P>
-            It is not finished. I designed the whole v2 redesign, now live in beta at
-            new.curbnturf.com, reframing the product around the freedom of the trip
+            It is not finished. I designed the whole v2 redesign, now live at
+            curbnturf.com, reframing the product around the freedom of the trip
             rather than the mechanics of booking a spot, and I am writing backend
             alongside the design work to finish it.
           </P>

@@ -28,10 +28,8 @@ export default function Home() {
 
           <p className="mt-10 max-w-2xl text-lg leading-[1.65] text-soft md:text-xl">
             Founding designer at{" "}
-            {/* v2 runs at new.curbnturf.com until it replaces the current
-                site; point this back at www.curbnturf.com after the switch. */}
             <a
-              href="https://new.curbnturf.com"
+              href="https://www.curbnturf.com"
               target="_blank"
               rel="noreferrer"
               className="text-type underline decoration-edge/40 decoration-2 transition-colors hover:decoration-edge"
